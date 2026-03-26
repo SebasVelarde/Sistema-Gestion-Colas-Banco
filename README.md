@@ -100,10 +100,7 @@ Preferencial    Ventanilla 2    Ventanilla 3    Ventanilla 4    Ventanilla 5
 | `CColaPrioridad.cs` | Cola con prioridad para clientes                 |
 | `CBiblioteca.cs`    | Funciones de validación                          |
 
-## Compilación
-
-El proyecto fue desarrollado en **Visual Studio** (Windows) con **.NET Console App**:
-
+El proyecto fue desarrollado en **Visual Studio** con **.NET Console App**:
 1. Abrir Visual Studio y crear un proyecto de consola C#
 2. Agregar todos los archivos `.cs` al proyecto
 3. Compilar y ejecutar (Ctrl + F5)
@@ -111,6 +108,5 @@ El proyecto fue desarrollado en **Visual Studio** (Windows) con **.NET Console A
 ## Tecnologías
 
 - C# (.NET)
-- Visual Studio (IDE)
 - Estructuras de datos recursivas
 - Programación Orientada a Objetos
